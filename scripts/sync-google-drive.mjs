@@ -2,7 +2,10 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const apiBase = "https://www.googleapis.com/drive/v3";
-const rootFolderId = process.env.DRIVE_FOLDER_ID;
+const rootFolderIds = (process.env.DRIVE_FOLDER_IDS ?? "")
+  .split(",")
+  .map((folderId) => folderId.trim())
+  .filter(Boolean);
 const accessToken = process.env.DRIVE_ACCESS_TOKEN;
 const outputRoot = path.resolve("archive/google-drive");
 const googleDocMimeType = "application/vnd.google-apps.document";
@@ -20,8 +23,11 @@ const exportTypes = [
 ];
 
 function requireConfiguration() {
-  if (!rootFolderId) {
-    throw new Error("The DRIVE_FOLDER_ID repository variable is required.");
+  if (rootFolderIds.length === 0) {
+    throw new Error("The DRIVE_FOLDER_IDS repository variable is required.");
+  }
+  if (new Set(rootFolderIds).size !== rootFolderIds.length) {
+    throw new Error("DRIVE_FOLDER_IDS must not contain duplicate folder IDs.");
   }
   if (!accessToken) {
     throw new Error("Google Drive authentication did not provide an access token.");
@@ -153,13 +159,25 @@ async function syncFolder(folderId, relativePath, visitedFolders, entries) {
 async function main() {
   requireConfiguration();
 
-  const sourceFolder = await getFolder(rootFolderId);
-  if (sourceFolder.trashed || sourceFolder.mimeType !== googleFolderMimeType) {
-    throw new Error("DRIVE_FOLDER_ID must identify an accessible, non-trashed Drive folder.");
+  const sourceFolders = await Promise.all(
+    rootFolderIds.map(async (folderId, index) => ({
+      folderId,
+      sourceLabel: `account-${index + 1}`,
+      folder: await getFolder(folderId),
+    })),
+  );
+  for (const { folderId, sourceLabel, folder } of sourceFolders) {
+    if (folder.trashed || folder.mimeType !== googleFolderMimeType) {
+      throw new Error(
+        `Drive source ${sourceLabel} (${folderId}) must be an accessible, non-trashed folder.`,
+      );
+    }
   }
 
   const entries = [];
-  await syncFolder(rootFolderId, "", new Set(), entries);
+  for (const { folderId, sourceLabel } of sourceFolders) {
+    await syncFolder(folderId, sourceLabel, new Set(), entries);
+  }
 
   const indexLines = [
     "# Google Drive archive",

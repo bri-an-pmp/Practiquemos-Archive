@@ -36,7 +36,7 @@ jobs:
       - name: Export reviewed Google Docs
         env:
           DRIVE_ACCESS_TOKEN: ${{ steps.google-auth.outputs.access_token }}
-          DRIVE_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+          DRIVE_FOLDER_IDS: ${{ vars.DRIVE_FOLDER_IDS }}
         run: node scripts/sync-google-drive.mjs
 
       - name: Propose archive updates
@@ -49,6 +49,6 @@ jobs:
           commit-message: Sync reviewed Google Drive archive
           title: Sync reviewed Google Drive archive
           body: |
-            Automated export of the reviewed Google Drive folder.
+            Automated export of the reviewed Google Drive folders.
 
             Google Docs are archived as PDF and DOCX. Review the changed files before merging.
