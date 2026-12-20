@@ -41,3 +41,8 @@ Nombre: ________________________ Fecha: ____________
 | 10 | 💼 ¿Qué trabajo te gustaría tener por un día? |  |  |
 
 Mi gemelo número uno: ______________________ Tenemos en común: ______________________
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

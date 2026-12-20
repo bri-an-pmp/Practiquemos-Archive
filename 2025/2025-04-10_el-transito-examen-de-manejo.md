@@ -33,3 +33,8 @@ language: "es"
 10. **Zona de no adelantar** – No passing zone
 
 *(La hoja también menciona otro video, un audio y una actividad «PDF a audio», solo como enlaces y sin más contenido; los enlaces se han quitado.)*
+
+---
+
+© 2025 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2025 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

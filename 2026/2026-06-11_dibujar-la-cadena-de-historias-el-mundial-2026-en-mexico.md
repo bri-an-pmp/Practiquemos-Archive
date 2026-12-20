@@ -104,3 +104,8 @@ Cada estudiante añade su dibujo SIN borrar lo de sus compañeros, de modo que a
 - ser local — to be the home team/host
 - el contrincante — opponent, rival
 - tenerla difícil — to have it tough/face a hard challenge
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

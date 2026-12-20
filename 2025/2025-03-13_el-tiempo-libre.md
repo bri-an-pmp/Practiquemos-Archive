@@ -35,3 +35,8 @@ Después, cada pareja comparte un resumen breve de lo que su compañero dijo.
 ### 2. Video: el tiempo libre
 
 [Ejercicio de completar espacios mientras se ve un video sobre el tiempo libre (basado en un video de YouTube para estudiantes de español). La transcripción no se incluye aquí. El texto describe actividades de fin de semana: pasear por el parque o la ciudad, ir al mercado y al centro comercial, salir con amigos a un bar o una terraza, hacer deporte, ir a la playa o a la montaña, ir al cine, al teatro, a un museo o a un concierto, quedarse en casa descansando, y hacer una excursión al campo. Los estudiantes escriben unas 28 palabras que faltan mientras escuchan.]
+
+---
+
+© 2025 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2025 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

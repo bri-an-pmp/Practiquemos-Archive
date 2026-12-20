@@ -34,3 +34,8 @@ language: "es"
 - Deberías tratar de hablar menos y escuchar más. — *You should try to speak less and listen more.*
 - Tienes que trabajar más fuerte si quieres ver buenos resultados. — *You have to work harder if you want to see good results.*
 - Es una buena idea lavar los platos antes de acostarse. — *It's a good idea to do the dishes before going to bed.*
+
+---
+
+© 2025 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2025 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

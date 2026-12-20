@@ -39,3 +39,8 @@ language: "es"
 **3. 🎓 El Regreso al Pueblo** Alguien vuelve a su pueblo natal después de 15 años para el funeral de un ser querido y se reencuentra con su primer amor — que ahora está casado/a con su mejor amigo/a de la infancia. *Ideas para personajes:* el/la que regresa, el ex-amor, el/la esposo/a actual, el mejor amigo/la mejor amiga que sabe todos los secretos, un padre o una madre que se opone a la relación.
 
 *(Archive note: the printed sheet ends after the third premise; the fourth premise and the "Ficha de producción" it mentions are not in the file.)*
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

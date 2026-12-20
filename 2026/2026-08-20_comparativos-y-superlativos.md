@@ -50,3 +50,8 @@ Nombre: ______________________ Fecha: ______________________
 18. Después de correr cinco kilómetros, llegué a casa __________________. (cansado; superlativo absoluto con -ísimo)
 19. La película fue __________________: todos nos reímos durante dos horas. (divertido; superlativo absoluto con -ísimo)
 20. El examen parecía __________________, pero terminé en quince minutos. (difícil; superlativo absoluto con -ísimo)
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

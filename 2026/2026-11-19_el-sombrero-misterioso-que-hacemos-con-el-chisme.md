@@ -37,3 +37,8 @@ language: "es"
 **Situación 2: El hermano y «los libros»** Mi prima me juró que tu hermano menor, Andrés, dejó la universidad hace tres meses. Tus papás no saben nada y le siguen mandando $400 cada mes a él para «los libros y el transporte». Según tu prima, Andrés ahora trabaja en un taller mecánico y está muy contento. Él siempre dijo que la universidad no era para él, pero tus papás trabajaron muchos años para pagarla y están muy orgullosos de que sea el primero de la familia en estudiar. Tu prima dice que ya se lo contó a dos tías.
 
 ¿Quién tiene razón: Andrés, tus papás o tu prima? ¿Hablas primero con Andrés o con tus papás?
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

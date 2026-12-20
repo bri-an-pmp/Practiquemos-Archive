@@ -81,3 +81,8 @@ Esta es la trampa que van a resolver en las siguientes 10 preguntas: no basta co
 1. ¿Qué rasgos con SER mostró cada personaje al defender su postura?
 2. ¿Cómo influyó el estado de ánimo (ESTAR) de cada uno en la conversación?
 3. ¿Crees que el jefe tomó la decisión correcta? ¿Por qué?
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

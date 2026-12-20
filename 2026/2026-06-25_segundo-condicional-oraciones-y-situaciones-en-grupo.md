@@ -48,3 +48,8 @@ language: "es"
 **4. 👨‍👩‍👧 La cena familiar con consejos que nadie pidió** *Problema:* el hijo anuncia que va a dejar su trabajo estable para abrir un negocio de tacos. La familia tiene 10 minutos para convencerlo o apoyarlo antes de que llegue el postre. *Roles:* abuela que solo habla del pasado · hijo con el gran plan · pareja del hijo que tiene dudas · tío que fracasó en los negocios pero opina igual · hermana menor que graba todo para redes sociales *2.ª condicional:* "Si tuviera el dinero, yo también abriría mi propio negocio." *Vocabulario:* negocio, riesgo, inversión, estabilidad, sueño, fracaso, apoyo, deuda, emprender, orgullo familiar
 
 *(Archive note: the printed sheet starts at "Actividad 2"; no "Actividad 1" was on it.)*
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

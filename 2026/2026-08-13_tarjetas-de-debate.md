@@ -46,3 +46,8 @@ language: "es"
 |  |  |
 
 *(Archive note: the printed PDF has four groups, though its subtitle says "5 grupos". A fuller Google Doc version of the same sheet adds a fifth card, "¿Es mejor vivir en la ciudad o en el campo?"; it was not on the printed sheet and is not included here.)*
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

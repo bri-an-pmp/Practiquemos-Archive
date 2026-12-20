@@ -84,3 +84,8 @@ language: "es"
 - **Para el tribunal:** ¿Qué pide usted exactamente? · ¿Es cierto que…? · ¿Tiene pruebas de eso? · Conteste sí o no. · ¡Orden en la sala! · Objeción: se acepta / se rechaza. · Este tribunal falla a favor de… y ordena que… porque… ¡Caso cerrado!
 
 **Vocabulario:** prestar · pedir prestado · deber · devolver · la deuda · quedar a deber · el anticipo · el recibo · pagar en abonos · estafar («me vio la cara») · cumplir / incumplir · quedar en que… · tener la culpa · la sentencia · fallar a favor / en contra de · la tanda (MX; cundina, san, natillera, pandero según el país)
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

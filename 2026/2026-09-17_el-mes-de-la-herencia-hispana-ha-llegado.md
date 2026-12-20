@@ -34,3 +34,8 @@ language: "es"
 **Actividad grupal (30 min)**
 
 **¿Cuál es tu superpoder? (hablar + escuchar)** En grupos, cada persona tiene 5 minutos para pensar en y contar un talento o fortaleza suya y una anécdota que lo demuestre; los demás hacen al menos una pregunta. Luego el grupo elige un «superpoder del equipo» y un portavoz presenta a un compañero.
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

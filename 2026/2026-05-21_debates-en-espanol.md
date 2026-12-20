@@ -52,3 +52,8 @@ language: "es"
 | Cada quien come como quiere en su plato | Pierdes la textura crujiente de la orilla |
 
 *Vocabulario:* los cubiertos — cutlery / utensils · pretencioso/-a — pretentious · quemarse — to burn yourself · la etiqueta — etiquette / manners · la tradición — tradition · exagerar — to exaggerate
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

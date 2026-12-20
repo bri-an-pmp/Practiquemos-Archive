@@ -31,3 +31,8 @@ language: "es"
 | …come tacos más de dos veces por semanaNombre: ________ | …practica yogaNombre: ________ | …ha nadado en Barton SpringsNombre: ________ | …duerme la siesta cada semanaNombre: ________ |
 | …ha cocinado flan caseroNombre: ________ | …tiene una mascota con un nombre graciosoNombre: ________ | …es de otro estado o país (no de Texas)Nombre: ________ | …sabe bailar salsa o cumbiaNombre: ________ |
 | …se levanta antes de las 5 a. m.Nombre: ________ | …habla más de dos idiomasNombre: ________ | …tiene más de 3 hermanosNombre: ________ | …ha leído más de 3 libros este añoNombre: ________ |
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

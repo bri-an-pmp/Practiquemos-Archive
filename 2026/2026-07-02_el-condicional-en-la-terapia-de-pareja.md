@@ -104,3 +104,8 @@ language: "es"
   - Si tú estuvieras listo para casarte, ¿cuándo lo harías?
   - Si nosotros tuviéramos un hijo ahora, ¿cómo cambiaría nuestra vida?
   - Si yo esperara unos años más, ¿te sentirías más seguro de la decisión?
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

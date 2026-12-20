@@ -66,3 +66,8 @@ Cuando era niño, vivía en una casa con jardín. Todos los días jugaba al fút
 ### Video: recuerdos de la infancia
 
 [Ejercicio de completar espacios mientras se ve un video (basado en un video de YouTube para estudiantes de español). La transcripción no se incluye aquí. En el video, una mujer de la ciudad recuerda los veranos de su niñez en el pueblo de sus abuelos: el río, el bosque, los animales del campo y los juegos con su familia, usando el imperfecto. Los estudiantes escriben unas 30 palabras que faltan.]
+
+---
+
+© 2025 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2025 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

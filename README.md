@@ -80,3 +80,9 @@ An archive of the conversation activities used in the Practiquemos Español grou
 | December 3, 2026 | [Encuentra a tu gemelo](2026/2026-12-03_encuentra-a-tu-gemelo.md) | interview (find-your-twin mingle) |
 | December 17, 2026 | [Retos: ¿Cuál es tu mayor reto ahora?](2026/2026-12-17_retos-cual-es-tu-mayor-reto-ahora.md) | video discussion + song listening (gap-fill) |
 | December 17, 2026 | [Adiós, año viejo](2026/2026-12-17_adios-ano-viejo.md) | song listening + conversation + game |
+
+## License
+
+© 2025–2026 Brian Athey. All activities in this archive are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You may print, share and adapt them for non-commercial use, such as classes, libraries and conversation groups, as long as you credit Brian Athey. Selling them, or using them in a paid product, is not allowed without permission. See [LICENSE](LICENSE).
+
+Songs, films and videos named in the activities belong to their own creators and are not covered by this license.

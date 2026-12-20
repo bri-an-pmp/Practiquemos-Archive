@@ -29,3 +29,8 @@ language: "es"
 3. ¿Los monolingües toman la perspectiva del otro mejor que los bilingües?
 4. ¿Ser bilingüe ayuda con el envejecimiento del cerebro?
 5. ¿Hay algún elemento «negativo» de ser bilingüe?
+
+---
+
+© 2025 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2025 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

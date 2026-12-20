@@ -45,3 +45,8 @@ language: "es"
 
 4. Los demás estudiantes intentan adivinar qué objeto es. El que lo adivine primero saca el siguiente objeto y repite el proceso.
 5. Opcional: Para hacerlo más desafiante, se puede establecer un tiempo límite o pedir que cada estudiante haga una historia breve con el objeto después de que se adivine.
+
+---
+
+© 2025 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2025 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

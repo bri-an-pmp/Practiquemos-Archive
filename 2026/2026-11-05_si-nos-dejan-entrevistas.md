@@ -35,3 +35,8 @@ language: "es"
 8. ¿Qué apodo te han puesto alguna vez y por qué? *Repregunta:* ¿Te gustaba o lo odiabas? ¿Todavía te lo dicen?
 9. ¿Tienes alguna manía, superstición o costumbre rara? *Repregunta:* ¿Desde cuándo? ¿Alguien más en tu familia la tiene?
 10. ¿Qué es lo más loco o lo más valiente que has hecho en tu vida? *Repregunta:* ¿Lo volverías a hacer? ¿Qué dijo tu familia?
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.

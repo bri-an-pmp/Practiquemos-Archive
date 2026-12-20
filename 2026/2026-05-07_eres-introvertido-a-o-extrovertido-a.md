@@ -71,3 +71,8 @@ language: "es"
 **🎤 Completa la letra** [Escuchen la canción «Mañana será bonito» de Karol G. La letra no se incluye aquí.]
 
 *(Archive note: the sheet came as an Apple Pages file; its text was recovered from the file's internal data and checked against its first-page preview.)*
+
+---
+
+© 2026 Brian Athey. This activity is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial use if you credit Brian Athey.
+© 2026 Brian Athey. Esta actividad tiene licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): puede compartirla y adaptarla sin fines comerciales si menciona a Brian Athey como autor.
